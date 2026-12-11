@@ -25,9 +25,7 @@ repo image itself was captured with Ollama not running.
 
 ![PrivateAI Studio at phone width, live run](screenshots/privateai-studio/privateai-ui-no-ollama-phone.png)
 
-At phone width (390px) the layout does not adapt: the sidebar
-keeps half the screen and the main panel is cut off, including
-the file picker button. Desktop is the usable layout.
+The phone screenshot above was taken before the 11 Dec 2026 fix: at 390px the sidebar kept half the screen and the main panel was cut off, including the file picker button. Desktop is the usable layout.
 
 The three images above are new captures from that live run.
 The app was started with `uvicorn app.main:app` on this Linux
@@ -229,8 +227,7 @@ on 11 Dec 2026 (see Screenshots above).
   at about 2.5 MB/s shared, so `llama3.1` alone took about 30
   minutes to pull, and the model holds about 5 GB of RAM while
   it runs. Give the machine room for the models.
-- The layout does not adapt to phone width: at 390px the
-  sidebar takes half the screen and the main panel is cut off.
+- Phone layout (fixed 11 Dec 2026, PR #1): under 640px the sidebar stacks on top and the main panel takes the full width. The phone screenshot above still shows the old layout, taken before the fix.
 - Answer quality depends on the models you pull.
 - Scanned PDFs (images with no text layer) give no readable text;
   there is no OCR. Word and PowerPoint files are not supported.
