@@ -60,3 +60,11 @@ button.ghost {
 .note-item:hover { background: #21262d; }
 .hint { font-size: 13px; color: #8b949e; }
 .error { color: #f85149; font-size: 14px; }
+
+@media (max-width: 640px) {
+  #app { flex-direction: column; }
+  #sidebar { width: 100%; border-right: none; border-bottom: 1px solid #30363d; padding: 12px; }
+  nav { flex-direction: row; flex-wrap: wrap; flex: none; margin-top: 10px; }
+  .mode { padding: 8px 10px; font-size: 13px; }
+  #main { padding: 16px; min-height: 0; }
+         }
