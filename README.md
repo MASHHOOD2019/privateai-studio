@@ -19,11 +19,11 @@ and matches the running UI exactly, including the red
 "Ollama not found, start Ollama to chat" status line: the
 repo image itself was captured with Ollama not running.
 
-![PrivateAI Studio UI, live run without Ollama](../screenshots/privateai-studio/privateai-ui-no-ollama.png)
+![PrivateAI Studio UI, live run without Ollama](screenshots/privateai-studio/privateai-ui-no-ollama.png)
 
-![PrivateAI Studio live API proof](../screenshots/privateai-studio/privateai-api-proof.png)
+![PrivateAI Studio live API proof](screenshots/privateai-studio/privateai-api-proof.png)
 
-![PrivateAI Studio at phone width, live run](../screenshots/privateai-studio/privateai-ui-no-ollama-phone.png)
+![PrivateAI Studio at phone width, live run](screenshots/privateai-studio/privateai-ui-no-ollama-phone.png)
 
 At phone width (390px) the layout does not adapt: the sidebar
 keeps half the screen and the main panel is cut off, including
@@ -55,9 +55,9 @@ was asked, and the answer came back with a citation,
 app that never sends documents to the cloud [1]", saved in
 chat history.
 
-![PrivateAI Studio UI with Ollama connected](../screenshots/privateai-studio/privateai-ui-working.png)
+![PrivateAI Studio UI with Ollama connected](screenshots/privateai-studio/privateai-ui-working.png)
 
-![PrivateAI Studio real chat answer](../screenshots/privateai-studio/privateai-chat-proof.png)
+![PrivateAI Studio real chat answer](screenshots/privateai-studio/privateai-chat-proof.png)
 
 The first image is the live UI with the green "Ollama
 connected" status and the uploaded `test-doc.txt` in the
